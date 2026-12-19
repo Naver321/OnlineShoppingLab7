@@ -3,7 +3,7 @@
 public class OnlineShoppingSystem {
 
     public static void main(String[] args) {
-
+    	// Create processor and logger objects shared by all worker threads
         OrderProcessor processor = new OrderProcessor();
         OrderLogger logger = new OrderLogger();
 
